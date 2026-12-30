@@ -67,6 +67,18 @@ Wiring diagrams and the FluidNC configuration will be available after final hard
 - [MyMiniCNC Touch Control](https://myminicnc.it/touch-control-en.php)
 - [Discord Community](https://discord.gg/A4Mjbaq4F)
 
+## 🛒 Buy the PCB or DIY Kit
+
+Want to build your own MyMiniCNC FluidNC Controller?
+
+The original PCB and DIY assembly kits are available directly from the official MyMiniCNC website.
+
+[![Buy PCB or Kit](https://img.shields.io/badge/BUY_PCB_OR_KIT-Official_Store-FF8800?style=for-the-badge&logo=paypal&logoColor=white)](https://myminicnc.it/controller-en.php#controller-shop)
+
+🇮🇹 [Acquista PCB o kit – Negozio italiano](https://myminicnc.it/controller.php#controller-shop)
+
+Gerber files and technical documentation remain freely available.
+
 ## Support
 
 Join our Discord community to ask questions,
