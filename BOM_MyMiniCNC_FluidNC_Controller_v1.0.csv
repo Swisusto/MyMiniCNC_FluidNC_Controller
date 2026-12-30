@@ -1,0 +1,16 @@
+﻿Ref,Qty,Value,Component IT,Component EN,Notes IT,Notes EN
+U1,1,ESP32-S3-DevKitC-1 N8R8,Scheda di sviluppo,Development board,Verificare variante e impronta; due file di 22 pin nello schema.,Check board variant and footprint; two 22-pin rows in the schematic.
+U2–U7,6,PC817,Optoisolatore,Optocoupler,Verificare package/CTR della variante utilizzata.,Verify the package/CTR of the selected variant.
+R1–R5,5,330 Ω,Resistenza,Resistor,Potenza e tolleranza non specificate.,Power rating and tolerance unspecified.
+R6–R10,5,1 kΩ,Resistenza,Resistor,Potenza e tolleranza non specificate.,Power rating and tolerance unspecified.
+R11–R15,5,10 kΩ,Resistenza,Resistor,Potenza e tolleranza non specificate.,Power rating and tolerance unspecified.
+R16,1,220 Ω,Resistenza,Resistor,Potenza e tolleranza non specificate.,Power rating and tolerance unspecified.
+C1,1,104 (100 nF),Condensatore ceramico,Ceramic capacitor,Tensione nominale e passo non specificati.,Voltage rating and pitch unspecified.
+"J1–J11, J13, J14, J16, J18, J19",16,2 pin,Connettore a 2 poli,2-pin connector,"Tipo, passo e portata da verificare sul PCB.","Verify type, pitch and current rating against the PCB."
+J12,1,1 × 6 pin,Connettore modulo SD,SD module connector,Verificare passo e disposizione pin.,Verify pitch and pin arrangement.
+J17,1,1 × 4 pin,Connettore modulo alimentazione,Power module connector,"Modello, passo e disposizione pin da verificare.","Verify model, pitch and pin arrangement."
+PCB,1,v1.0,Circuito stampato,Printed circuit board,"Gerber ufficiali, revisione in pre-release.",Official Gerbers; pre-release revision.
+Opzionale / optional,2,1 × 22 pin,Zoccolo femmina per U1,Female socket header for U1,Non indicato come riferimento separato; verificare se si intende rendere U1 estraibile.,Not separately referenced; verify if U1 will be socketed.
+Modulo esterno / external module,1,24 V → 5 V,Convertitore DC-DC,DC-DC converter,"Modulo richiesto per ricavare 5 V dai 24 V, evitando un secondo alimentatore. Verificare specifiche e portata.",Required module to derive 5 V from 24 V without a second power supply. Verify ratings and capacity.
+Modulo esterno / external module,1,SPI microSD,Modulo microSD,microSD module,Lettore SD esterno previsto nella configurazione completa. Verificare modello e livelli logici.,External SD reader in the complete configuration. Verify model and logic levels.
+Modulo esterno / external module,1,PWM 3.3 V → 0–10 V,Convertitore PWM / analogico,PWM-to-analog converter,"Modulo con ingresso PWM compatibile 3,3 V e uscita 0–10 V per comando mandrino compatibile; verificare specifiche e collegamenti.",Module with 3.3 V-compatible PWM input and 0–10 V output for compatible spindle control; verify specifications and connections.
