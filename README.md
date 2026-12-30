@@ -41,6 +41,15 @@ cost of less than €20, depending on component prices and suppliers.
 - MyMiniCNC Doctor integration
 - MyMiniCNC Touch Control compatibility
 
+## Technical Documentation
+
+### Electrical Schematic
+
+View or download the complete electrical schematic
+of the MyMiniCNC FluidNC Controller.
+
+[📄 Electrical Schematic (PDF)](./MyMiniCNC_FluidNC_Controller_Schematic.pdf)
+
 ## Downloads
 
 The official Gerber files, wiring diagrams, bill of
