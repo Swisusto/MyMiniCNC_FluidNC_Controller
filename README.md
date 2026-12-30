@@ -48,13 +48,17 @@ cost of less than €20, depending on component prices and suppliers.
 View or download the complete electrical schematic
 of the MyMiniCNC FluidNC Controller.
 
-[📄 Electrical Schematic (PDF)](./MyMiniCNC_FluidNC_Controller_Schematic.pdf)
+[📄 Electrical Schematic (PDF)](./CNC_CONTROLLER.pdf)
 
 ## Downloads
 
-The official Gerber files, wiring diagrams, bill of
-materials and FluidNC configuration will be available
-after final hardware validation.
+The PCB manufacturing files for Hardware v1.0 are available free of charge as a pre-release.
+
+- [📥 Gerber files (ZIP)](https://github.com/Swisusto/MyMiniCNC_FluidNC_Controller/releases/download/v1.0/CNC_CONTROLLER_MYMINICNC.zip)
+- [📋 Bill of materials (BOM, CSV)](./BOM_MyMiniCNC_FluidNC_Controller_v1.0.csv)
+- [Hardware v1.0 release notes and assets](https://github.com/Swisusto/MyMiniCNC_FluidNC_Controller/releases/tag/v1.0)
+
+Wiring diagrams and the FluidNC configuration will be available after final hardware validation.
 
 ## MyMiniCNC Ecosystem
 
